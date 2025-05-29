@@ -2,7 +2,7 @@ import openai
 import numpy as np
 
 print("here")
-openai.api_key = 'REDACTED-REVOKED-KEY'
+openai.api_key = 'xxxxxxx'
 print("key verified")
 target_objects = [
     "gingerbread house",
