@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# GLIP compiled extension and build tree (rebuilt by `python setup.py build develop --user`)
+GLIP/build/
+GLIP/maskrcnn_benchmark/_C*.so
+*.so
+*.o
+
+# Downloaded checkpoints and benchmark data
+GLIP/MODEL/
+*.pth
+pasture_builds/
+datasets/
+*.tar.gz
+
+# Run outputs
+results/
+viz/
+figures/*/
+media/media_data/
+metrics.json.gz
+
+# Environment and editor
+.env
+.venv/
+.DS_Store
