@@ -106,7 +106,7 @@ if __name__ == "__main__":
         action="store",
         type=str,
         required=True,
-        help="e.g., media/media_data/FloorPlan_Val3_5_GingerbreadHouse_1.json or any other evaluation",
+        help="e.g., results/VLTNet_longtail_longtail/FloorPlan_Val3_5_GingerbreadHouse_1.json",
     )
     parser.add_argument(
         "--thor-build",
