@@ -1,4 +1,6 @@
 
+import os
+
 import openai
 import numpy as np
 import random
@@ -15,8 +17,7 @@ sample input:
 
 # goal_prompt = "Alarm Clock"
 
-# openai.api_key = 'YOUR-KEY-HERE'
-openai.api_key = 'xxxx'
+openai.api_key = os.environ["OPENAI_API_KEY"]
 
 
 processor = ViltProcessor.from_pretrained("dandelin/vilt-b32-finetuned-vqa")

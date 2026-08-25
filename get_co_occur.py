@@ -1,9 +1,9 @@
+import os
+
 import openai
 import numpy as np
 
-print("here")
-openai.api_key = 'xxxxxxx'
-print("key verified")
+openai.api_key = os.environ["OPENAI_API_KEY"]
 target_objects = [
     "gingerbread house",
     "espresso machine",
