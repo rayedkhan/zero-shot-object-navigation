@@ -1,4 +1,4 @@
-name: merge
+name: vltnet
 channels:
   - pytorch
   - aihabitat
@@ -190,7 +190,7 @@ dependencies:
   - smmap=3.0.5=pyh44b312d_0
   - snappy=1.1.9=hbd366e4_1
   - sqlite=3.39.0=h5082296_0
-  - tbb=2020.2=h4bd325d_4
+  - tbb=2020.3
   - tifffile=2020.10.1=py_0
   - tk=8.6.12=h1ccaba5_0
   - toolz=0.11.2=pyhd8ed1ab_0
