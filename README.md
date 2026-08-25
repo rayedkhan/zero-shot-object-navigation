@@ -26,7 +26,7 @@ That 0.646 is the figure I had been quoting as accuracy, and it is not one. `suc
 
 Every action-level figure from my write-up is this same field. Across three runs each, VLTNet scored 0.650, 0.685 and 0.886 against the baseline's 0.600, 0.646 and 0.624, so VLTNet does lead consistently. It leads on movement quality. The two aggregations in the table are the only ones I have alongside `success`, and they are the ones that changed my mind about what was being measured.
 
-The failures are also not where I expected. `success_agg.py` sorts each failed episode into vision, exploration or planning. All three GLIP failures and two of the three VLTNet failures landed in vision, meaning the episode ended early because the agent decided it had found the target and stopped somewhere wrong. Nothing failed for want of a route. Caveat below on how much weight that bucketing can hold.
+`success_agg.py` sorts each failed episode into vision, exploration or planning, and every failure here was recorded as a vision failure. The obvious reading is that perception was the bottleneck and routing was fine. I no longer think that reading is safe: vision is the fallback branch, and the conditions for the other two cannot fire under this config. See below.
 
 ## How it works
 
