@@ -8,7 +8,9 @@ Tell a simulated robot "find the gingerbread house" and it has to go find one, h
 
 ## The result
 
-Two metrics over the same three episodes, pointing in opposite directions. This is `success_agg.py` on the Pasture longtail split, read straight off the terminal.
+Two metrics pointing in opposite directions. This is `success_agg.py` on the Pasture longtail split, read straight off the terminal.
+
+The two agents drew different episodes: VLTNet was given GingerbreadHouse, RiceCooker and Tricycle, the baseline Crate, EspressoMachine and Surfboard. So this is not a paired comparison and the gap between the two columns should not be read as one.
 
 | | VLTNet | GLIP baseline |
 | --- | --- | --- |
