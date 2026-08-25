@@ -68,7 +68,7 @@ def main():
         "--error_analysis", action='store_true'
     )
     parser.add_argument(
-        "--visulize", action='store_true'
+        "--visualize", action='store_true'
     )
 
     parser.add_argument(

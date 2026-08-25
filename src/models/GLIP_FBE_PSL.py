@@ -581,7 +581,7 @@ class CLIP_LLM_FMMAgent_NonPano(Agent):
             self.using_random_goal = True
             stg_y, stg_x, number_action = self._plan(traversible, self.goal_map, self.full_pose, cur_start, cur_start_o, self.found_goal)
         # ------------------------------
-        if self.args.visulize:
+        if self.args.visualize:
             # print("==========visualizing==========")
             save_map = copy.deepcopy(torch.from_numpy(traversible))
             gray_map = torch.stack((save_map, save_map, save_map))
