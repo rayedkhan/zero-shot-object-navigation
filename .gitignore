@@ -17,12 +17,13 @@ pasture_builds/
 datasets/
 *.tar.gz
 
-# Run outputs
+# Run outputs. figures/<kind>/ must exist on disk before a run starts, so one
+# sample frame per directory stays tracked and everything after it is ignored.
 results/
 viz/
-figures/*/
-media/media_data/
 metrics.json.gz
+figures/*/*.png
+!figures/*/img0.png
 
 # Environment and editor
 .env
