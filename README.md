@@ -1,8 +1,8 @@
 # Project Description
 
-![Egocentric view from one evaluation episode](media/episode.gif)
+![Language-guided object navigation in Pasture](media/gingerbread_example.gif)
 
-*Egocentric view from one evaluation episode in AI2-THOR. A rice cooker passes through frame near the end.*
+*Teaser from [CoW on Pasture](https://github.com/columbia-ai-robotics/cow) (Columbia), whose benchmark and evaluation harness this project builds on.*
 
 This implementation is a research prototype that combines cutting-edge Vision-Language Models (VLMs), Large Language Models (LLMs) and a Tree-of-Thoughts planner to enable zero-shot object navigation and interaction in the RoboTHOR simulator. It begins by building and refining real-time RGB-D semantic maps, then uses a frontier-based exploration strategy (guided by VLM outputs) to identify and prioritize unexplored regions. A deterministic policy module translates the VLM’s high-level reasoning into precise navigation and manipulation commands, while a natural-language interface allows users to issue free-form commands like “find the red mug in the kitchen” and have the robot execute them on unseen objects.
 
